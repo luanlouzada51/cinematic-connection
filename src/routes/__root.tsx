@@ -15,6 +15,7 @@ import { I18nProvider } from "@/lib/i18n";
 import { AuthProvider } from "@/hooks/useAuth";
 import { Toaster } from "@/components/ui/sonner";
 import { ConsentBanner } from "@/components/ConsentBanner";
+import { SmoothScroll } from "@/components/SmoothScroll";
 
 
 
@@ -156,6 +157,7 @@ function RootComponent() {
       <I18nProvider>
         <AuthProvider>
           {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
+          <SmoothScroll />
           <Outlet />
           <Toaster position="top-center" richColors />
           <ConsentBanner />
